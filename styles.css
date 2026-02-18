@@ -87,6 +87,7 @@ body {
 ul {
     list-style: none;
     padding: 1rem ;
+    font-family: monospace;
 }
 
 li{
